@@ -1153,8 +1153,8 @@ padding:3px 9px;font-weight:700;color:var(--ink)}
 .coupon-banner .cb-t small{display:block;font-size:12.5px;font-weight:700;
   letter-spacing:.08em;color:#c9c9c2;margin-top:5px}
 .coupon-banner:hover .cb-t small{color:#ffe3d6}
-.cover-coupon{pointer-events:auto;display:inline-flex;align-items:center;gap:9px;
-  background:var(--ink);color:#fff;text-decoration:none;font-weight:900;font-size:14.5px;
+.cover-coupon{pointer-events:auto;display:inline-flex;align-items:center;gap:9px;max-width:100%;
+  background:var(--ink);color:#fff;text-decoration:none;font-weight:900;font-size:14.5px;line-height:1.45;
   letter-spacing:.06em;padding:10px 16px;min-height:46px;border:1.5px dashed rgba(255,179,0,.75);
   animation:couponFloat 3.8s ease-in-out infinite}
 .cover-coupon b{font-family:var(--disp);font-weight:900;font-stretch:112%;
@@ -1694,7 +1694,7 @@ p,li,dd,.bp-next,.cal-picked,.hint,.age-hint,.reg-form-note{overflow-wrap:break-
         <span class="cc-k mono">Every Idea Lights Up</span>
         <span class="cc-t">好点子，<br>一个个<em>冒出来</em>。</span>
         <span class="cc-hint">点一下机器人，再冒一颗灯泡</span>
-        <a class="cover-coupon" href="#register"><b>¥50</b>新人券 · 仅个人报名，团队定制不可用 →</a>
+        <a class="cover-coupon" href="#register"><b>¥50</b>新人券 · 首次注册领，首单抵扣 · 仅个人报名，团队不可用 →</a>
         <a class="cover-scroll" href="#intro">下滑看文字介绍 <span aria-hidden="true">↓</span></a>
       </div>
     </div>
@@ -1705,9 +1705,9 @@ p,li,dd,.bp-next,.cal-picked,.hint,.age-hint,.reg-form-note{overflow-wrap:break-
       <p class="idea-line"><span class="il-1">跨越AI<span class="hl">信息差</span>，1-2节课</span><span class="il-2">掌握受用终身的硬核<span class="hl">真本事</span>。</span></p>
       <div class="hero-cred mono"><b>主讲 Dr.Bin</b><span>美国佐治亚大学</span><span>·</span><span>俄克拉荷马州立大学（Oklahoma State University）</span></div>
       <div class="hero-proof" aria-label="一目了然"><span class="bilingual">可双语 / 英语教学</span><span><b>18</b>项新本事</span><span>学完带走<b>作品</b></span><span><b>6-12人</b>小班</span><span>团队定制<b>整班 / 合作</b></span></div>
-      <a class="coupon-banner hero-coupon" href="#register" aria-label="注册领取 50 元新人券，每次约课可用一张">
+      <a class="coupon-banner hero-coupon" href="#register" aria-label="首次注册领取 50 元新人券，首单抵扣，仅个人报名使用，团队定制不可用">
       <span class="cb-amt">¥50<small>元</small></span>
-      <span class="cb-t">第一次来？<b>注册领新人券</b><small>仅个人报名使用，团队定制不可用 · 每次约课可用一张 · 不限首单</small></span>
+      <span class="cb-t">第一次来？<b>首次注册领新人券</b><small>首单抵扣 50 元 · 一人一次 · 仅个人报名，团队定制不可用</small></span>
       <span class="cb-go">去领取 →</span>
     </a>
 
@@ -1790,7 +1790,7 @@ p,li,dd,.bp-next,.cal-picked,.hint,.age-hint,.reg-form-note{overflow-wrap:break-
 <div class="ps-cell">
 <span class="ps-k">Individual · 个人报名</span>
 <span class="ps-t">个人报名 · 小班拼团</span>
-<p>在月历上选开放时间报名，<b>学完带走作品</b>。青少年分 <b>9-12岁、13-17岁</b> 两档，6–12 人小班。<b>新人券仅个人报名可用。</b></p>
+<p>在月历上选开放时间报名，<b>学完带走作品</b>。青少年分 <b>9-12岁、13-17岁</b> 两档，6–12 人小班。<b>新人券仅个人报名：首次注册领，首单使用。</b></p>
 <a class="ps-go" href="#book" data-goto-path="group">个人报名约课 →</a>
 </div>
 <div class="ps-cell">
@@ -1890,7 +1890,7 @@ p,li,dd,.bp-next,.cal-picked,.hint,.age-hint,.reg-form-note{overflow-wrap:break-
 <h2><span class="en">Book<br>Now</span><span class="cn">三步，约好一节课。</span></h2>
 <div>
 <p class="sub" id="bookSub">填表领券 → 选开放时间 → 加微信发送。月历上亮着的是可约时间，点一个即可。</p>
-<div class="note" id="bookNote"><b>新人券仅个人报名</b>&nbsp; 每次可用一张 · 不可叠加，择优使用</div>
+<div class="note" id="bookNote"><b>新人券仅个人报名</b>&nbsp; 首次注册领 · 首单抵扣 · 一人一次</div>
 </div>
 </div>
 <div class="book-progress" id="bookProgress" aria-label="约课进度">
@@ -1910,14 +1910,15 @@ p,li,dd,.bp-next,.cal-picked,.hint,.age-hint,.reg-form-note{overflow-wrap:break-
 <div class="step" id="regStep">第一步 · 填表领券（个人报名）</div>
 <h3 id="regTitle">个人报名，领一张<b>50 元新人券</b></h3>
 </div>
-<p id="regIntro">微信号、学员年龄、邮箱必填。</p>
+<p id="regIntro">首次注册领券，首单使用。微信号、学员年龄、邮箱必填。</p>
 </div>
 <div class="coupon-rules" id="couponRules" aria-label="新人券使用规则">
 <div><div class="cr-k">券怎么用</div><div class="coupon-only" style="margin-top:10px">仅个人报名使用<br>团队定制不可用</div></div>
 <ul>
 <li><b>仅个人报名使用</b>，团队定制不可用。</li>
-<li><b>每次约课可用一张</b>，不限首单。</li>
-<li>不可叠加，<b>择优使用</b>；激活后 30 天有效。</li>
+<li><b>首次注册领取，首单抵扣 50 元，一人一次</b>；一个微信号 / 手机号限领一次。</li>
+<li>激活后 <b>30 天内首单使用</b>；不可与其他优惠叠加，<b>择优享受</b>。</li>
+<li>激活按微信号核对，换手机重复领<b>不通过</b>。</li>
 </ul>
 </div>
 <div class="reg-grid">
@@ -1979,18 +1980,19 @@ p,li,dd,.bp-next,.cal-picked,.hint,.age-hint,.reg-form-note{overflow-wrap:break-
 <textarea id="regMessage" placeholder="有什么想跟我们说的，写在这里" rows="3"></textarea>
 </div>
 <div class="reg-err" id="regErr" role="alert"></div>
-<button class="claim-btn" id="claimBtn" type="button">点这里领取 50 元券码</button>
+<button class="claim-btn" id="claimBtn" type="button">首次注册，点这里领取 50 元券码</button>
 </div>
 <div class="ticket" id="ticket" aria-live="polite">
 <div class="tk-k">Newcomer Coupon · 新人券</div>
 <div class="coupon-only">仅个人报名使用 · 团队定制不可用</div>
 <div class="tk-amount"><span class="tk-yen">¥</span>50<span class="tk-unit">元</span></div>
-<div class="tk-t" id="ticketTitle">每次约课，抵扣 50 元</div>
-<div class="tk-d" id="ticketDesc">加微信发券码核对，即可激活。</div>
+<div class="tk-t" id="ticketTitle">首次注册领，首单抵扣 50 元</div>
+<div class="tk-d" id="ticketDesc">一人一次。加微信发券码核对，即可激活。</div>
 <ul class="tk-rules" aria-label="新人券规则">
 <li><b>仅个人报名使用</b>，团队定制不可用</li>
-<li><b>每次约课可用一张</b>，不限首单</li>
-<li>不可叠加，<b>择优使用</b>；激活后 30 天有效</li>
+<li><b>首次注册领取，首单抵扣，一人一次</b>；一个微信号 / 手机号限领一次</li>
+<li>激活后 <b>30 天内首单使用</b>；不可叠加，<b>择优享受</b></li>
+<li>激活按微信号核对，换手机重复领不通过</li>
 </ul>
 <div class="tk-code" id="ticketCode">DRBIN-······</div>
 <button class="tk-wx" id="copyTicketWechatBtn" type="button">第一步 · 复制微信号 18628339331，去微信添加好友</button>
@@ -2028,7 +2030,7 @@ p,li,dd,.bp-next,.cal-picked,.hint,.age-hint,.reg-form-note{overflow-wrap:break-
 <button class="path-btn" type="button" data-path="group" aria-pressed="true">
 <span class="k"><span>个人报名</span><span>●</span></span>
 <span class="t">个人报名 · 小班拼团</span>
-<span class="d">月历上亮着的是可约时间，点一个即可。<strong>6人成团 · 12人满班</strong>，可用新人券。</span>
+<span class="d">月历上亮着的是可约时间，点一个即可。<strong>6人成团 · 12人满班</strong>，首单可用新人券（首次注册领）。</span>
 </button>
 <button class="path-btn" type="button" data-path="team" aria-pressed="false">
 <span class="k"><span>团队定制</span><span>○</span></span>
@@ -2216,7 +2218,7 @@ p,li,dd,.bp-next,.cal-picked,.hint,.age-hint,.reg-form-note{overflow-wrap:break-
   <button type="button" class="toast-x" id="toastX" aria-label="关闭提示">✕</button>
 </div>
 <div class="quick-cta" id="quickCta" hidden>
-  <a href="#register" id="quickCtaLink"><b id="quickCtaTitle">第一次来？领 ¥50 新人券</b><small id="quickCtaSub">个人报名 · 点这里开始</small></a>
+  <a href="#register" id="quickCtaLink"><b id="quickCtaTitle">第一次来？领 ¥50 新人券</b><small id="quickCtaSub">个人报名 · 首次注册领，首单使用</small></a>
   <button type="button" id="quickCtaX" aria-label="关闭快捷入口">✕</button>
 </div>
 
@@ -3181,9 +3183,9 @@ el.innerHTML = "先选一个开放时间<small>选时间即报名该场。</smal
 }
 
 /* ---------- 注册领新人券：微信号（必填）+ 身份，电话选填 ----------
-   两步领取：注册先生成待激活券码（一个微信号一次只能领一张），
-   加官方微信发送券码、按微信号核对后激活；激活后 30 天内有效，
-   每次约课限用一张抵扣 50 元、不可叠加（不限首单）；同一人换手机重复领，激活不通过。 */
+   两步领取：仅个人报名，首次注册领取、首单使用，一人一次
+   （一个微信号/手机号限领一次）；加官方微信发送券码、按微信号核对后激活，
+   激活后 30 天内首单抵扣 50 元、不可叠加、择优享受；换手机重复领，激活不通过。 */
 var regState = { identity:"个人报名", wechat:"", age:"", phone:"", email:"", message:"", code:"",
   org:"", contact:"", audience:"", custom:"", lang:"中文", teamSubmitted:false };
 function regDetailLine(){
@@ -3208,7 +3210,7 @@ function regDetailLine(){
 }
 function couponLine(){
   var line = "";
-  if(regState.identity !== "团队定制" && regState.code) line += "50 元新人券：" + regState.code + "（请按微信号核对激活；激活后 30 天内有效，每次约课限用一张抵扣 50 元，不可叠加）\n";
+  if(regState.identity !== "团队定制" && regState.code) line += "50 元新人券：" + regState.code + "（首次注册领取、首单抵扣，一人一次，一个微信号/手机号限领一次；请按微信号核对激活，激活后 30 天内首单使用，不可与其他优惠叠加、择优享受；仅个人报名，团队定制不可用，换手机重复领不通过）\n";
   var detail = regDetailLine();
   if(detail) line += "登记信息（" + regState.identity + "）：\n" + detail;
   return line;
@@ -3246,7 +3248,7 @@ function showTicket(){
     + " · 微信 " + regState.wechat
     + (regState.message ? "。留言我们会一并看到" : "")
     + "。加微信发券码核对即可激活。";
-  ca.innerHTML = "50元券码 <b>" + regState.code + "</b> 待激活：加微信发送核对后可用。";
+  ca.innerHTML = "50元新人券码 <b>" + regState.code + "</b> 待激活：加微信发送核对后，首单抵扣（首次注册领，一人一次）。";
   ca.classList.add("show");
 }
 function applyRegIdentityUI(id){
@@ -3271,7 +3273,7 @@ function applyRegIdentityUI(id){
     ? "团队定制，填登记表" : "个人报名，领一张<b>50 元新人券</b>";
   document.getElementById("regIntro").textContent = team
     ? "不用新人券，价格按需求确认。机构、联系人、上课群体、定制诉求、微信号、邮箱必填。"
-    : "微信号、学员年龄、邮箱必填。";
+    : "首次注册领券，首单使用。微信号、学员年龄、邮箱必填。";
   document.getElementById("regFormNote").innerHTML = team
     ? "<b>团队定制</b> · 填得越全，确认越快；邮箱必填。不用新人券。"
     : "<b>个人报名</b> · 微信号、年龄、邮箱必填。";
@@ -3280,7 +3282,7 @@ function applyRegIdentityUI(id){
     : "填表领券 → 选开放时间 → 加微信发送。月历上亮着的是可约时间，点一个即可。";
   document.getElementById("bookNote").innerHTML = team
     ? "<b>团队定制</b>&nbsp; 价格按需求确认 · 不用新人券"
-    : "<b>新人券仅个人报名</b>&nbsp; 每次可用一张 · 不可叠加，择优使用";
+    : "<b>新人券仅个人报名</b>&nbsp; 首次注册领 · 首单抵扣 · 一人一次";
   document.getElementById("qrHint").textContent = team
     ? "先加微信，再回来复制信息发送。"
     : "先加微信，再回来复制信息发送。";
@@ -3297,7 +3299,7 @@ function applyRegIdentityUI(id){
   var claim = document.getElementById("claimBtn");
   claim.textContent = team
     ? (regState.teamSubmitted ? "已登记 ✓ 按两步发给我们" : "点这里提交团队登记")
-    : (regState.code ? "已领取待激活券码 ✓ 加官方微信激活" : "点这里领取 50 元券码");
+    : (regState.code ? "已领取待激活券码 ✓ 加官方微信激活" : "首次注册，点这里领取 50 元券码");
 }
 function setRegIdentity(id, announce){
   applyRegIdentityUI(id);
@@ -3306,7 +3308,7 @@ function setRegIdentity(id, announce){
     if(pathState !== want) setPath(want, announce);
     else if(announce) toast(id === "团队定制" ? "已切换团队定制" : "已切换个人报名",
       id === "团队定制" ? "不用新人券，价格按团队需求确认。填的内容都保留。"
-                        : "可用 50 元新人券。", {type:"info"});
+                        : "首次注册可领 50 元新人券，首单使用，一人一次。", {type:"info"});
   }
   if(typeof updateInquiry === "function") updateInquiry();
 }
@@ -3401,10 +3403,10 @@ document.getElementById("claimBtn").addEventListener("click", function(){
 document.getElementById("copyRegBtn").addEventListener("click", function(){
   if(regState.identity === "团队定制") return;
   collectReg();
-  var text = "你好，我注册领取了 Dr.Bin 博士的AI课 50 元新人券，请核对激活。\n"
+  var text = "你好，我首次注册领取了 Dr.Bin 博士的AI课 50 元新人券，请核对激活。\n"
     + "登记类型：个人报名\n"
     + regDetailLine()
-    + "待激活券码：" + regState.code + "（50 元新人券，仅个人报名使用，每次约课限用一张抵扣 50 元、不可叠加，激活后 30 天内有效）";
+    + "待激活券码：" + regState.code + "（50 元新人券，仅个人报名使用，团队定制不可用；首次注册领取、首单抵扣，一人一次，一个微信号/手机号限领一次；激活后 30 天内首单使用，不可与其他优惠叠加、择优享受；激活按微信号核对，换手机重复领不通过）";
   var hint = document.getElementById("ticketNext");
   copyText(text, this, "第二步已复制 ✓ 回微信粘贴发送", function(){
     hint.textContent = "券码信息已复制。回到微信对话，粘贴发给我们核对激活，就完成了。";
@@ -3556,7 +3558,7 @@ if(announce){
     {type:"info", actionLabel:"去填团队登记",
      actionFn:function(){ scrollToEl(document.getElementById("register")); }});
   else toast("已切换个人报名",
-    "可用 50 元新人券" + (jumped ? "，最近可约 " + fmtDay(jumped.date) : "") + "。",
+    "首次注册可领 50 元新人券，首单使用" + (jumped ? "，最近可约 " + fmtDay(jumped.date) : "") + "。",
     {type:"info", actionLabel:"去填表领券",
      actionFn:function(){ scrollToEl(document.getElementById("register")); }});
 }
@@ -3879,14 +3881,14 @@ function updateProgress(){
     hint = "<b>券码待激活。</b>下一步选开放时间"
       + (nearSlot ? "，最近可约是 <b>" + fmtDay(nearSlot.date) + "</b>" : "") + "。";
   } else {
-    hint = "<b>下一步：</b>填表领 50 元券码（仅个人报名）"
+    hint = "<b>下一步：</b>首次注册填表领 50 元券码（仅个人报名，首单使用）"
       + (nearSlot ? "，最近可约 <b>" + fmtDay(nearSlot.date) + "</b>" : "") + "。";
   }
   next.innerHTML = hint;
   var qcT = document.getElementById("quickCtaTitle"), qcS = document.getElementById("quickCtaSub");
   if(qcT && qcS){
     qcT.textContent = team ? "团队定制 · 整班与合作" : "第一次来？领 ¥50 新人券";
-    qcS.textContent = team ? "价格按需求确认 · 点这里填登记" : "个人报名 · 点这里开始";
+    qcS.textContent = team ? "价格按需求确认 · 点这里填登记" : "个人报名 · 首次注册领，首单使用";
   }
 }
 document.querySelectorAll(".bp-step").forEach(function(b){
